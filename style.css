@@ -1,0 +1,280 @@
+*{
+    margin: 0%;
+    border: 0cap;
+}
+body{
+    background-color:rgba(135, 212, 235, 0.596);
+}
+.navbar{
+    height: 67.2px;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+}
+.navbar2{
+    width: 1450px;
+    height: 67.2px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav_logo{
+    background-image: url(nav-logo.png);
+    height: 40px;
+    width: 160px;
+}
+#nav_search{
+    height: 24px;
+    width: 24px;
+    background-color:rgba(135, 212, 235, 0.596);
+    padding: 9px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+    align-content: center;
+}
+.nav_search{
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav_search2{
+    height: 40px;
+    width: 774px;
+   background-color:rgba(135, 212, 235, 0.596);
+    font-size: larger;
+}
+.navbar3{
+    display: flex;
+    align-items: center;
+    
+    
+}
+.nav_login{
+    height: 40px;
+    width: 112px;
+    align-content: center;
+}
+.nav_cart{
+    height: 24px;
+    width: 105px;
+    align-content: center;
+}
+.nav_saller{
+    height: 24px;
+    width: 194px;
+    align-content:center ;
+}
+.main{
+    display: flex;
+    justify-content: center;
+}
+.feature{
+    height:126px ;
+    width: 1500px;
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+.fet1{
+    height: 90px;
+    width: 130px;
+    padding-left: 24px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+    padding-top: 16px;
+    
+   
+}
+.fet11{
+    height: 64px;
+    width: 64px;
+    background-image: url(minuts.png);
+    
+}
+.fet2{
+    height: 93px;
+    width: 123px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+    padding-top: 16px;
+   
+}
+.fet22{
+     height: 64px;
+    width: 64px;
+    background-image: url(mobile.png);
+}
+.fet3{
+height:92px;
+width: 130px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+    padding-top: 16px;
+
+}
+.fet33{
+     height: 64px;
+    width: 64px;
+    background-image: url(Tv\ &\ Mobile.png);
+}
+.fet4{
+    height: 126px;
+    width: 137px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+    padding-top: 16px;
+
+
+}
+.fet44{
+    height: 64px;
+    width: 64px;
+    background-image: url(flight.png);
+}
+.fet5{
+
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+    padding-top: 16px;
+
+}
+.fet55{
+    height: 64px;
+    width: 64px;
+    background-image: url(Grocery.png);
+}
+.mainpic11{
+    height:290px;
+    width: 1500px;
+    background-color: white;
+    margin-left:10px;
+}
+.mainpic1{
+    height: 265px;
+    width: 1500px;
+    background-image: url(mainpic1.png);
+    background-size: cover;
+}
+.mainpic2{
+    height:230px;
+    width: 1500px;
+    background-image: url(mainpic2.png);
+    background-size: cover;
+    margin-left: 10px;
+}
+ /**#top_deal{
+    background-color: white;
+    margin-left: 10px;
+    width: 1300px;
+}**/
+.top_deal{
+    height: 255px;
+    width: 1300px;
+    background-color: white;
+    margin-left: 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.box1{
+    height: 240px;
+    width: 200px;
+}
+.box2{
+    height: 228px;
+    width: 200px;
+    padding-top: 50px;
+}
+.pic{
+    height: 152px;
+    width: 152px;
+    background-image: url(Fans_&_Gyser.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.pic2{
+    height: 152px;
+    width: 152px;
+    background-image: url(home_ewssential.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.pic3{
+  height: 152px;
+    width: 152px;
+    background-image: url(Projector.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.pic4{
+     height: 152px;
+    width: 152px;
+    background-image: url(best_mobile.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.pic5{
+     height: 152px;
+    width: 152px;
+    background-image: url(moniter.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+
+}
+.pic6{
+     height: 152px;
+    width: 152px;
+    background-image: url(watch.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.topdel_side{
+    height: 255px;
+    width: 190px;
+    background-image: url(topdeals_side.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left: 10px;
+   
+}
+.topdel2{
+    display: flex;
+}
+.main3{
+    height: 282px;
+    width: 1500px;
+    background-color: white;
+    margin-left: 10px;
+     display: flex;
+    justify-content:space-between;
+}
+.mainbox3{
+    height: 282px;
+    width: 494px;
+    background-image: url(floor.png);
+    background-size: cover;
+   
+}
+.mainbox33{
+    height: 282px;
+    width: 494px;
+    background-image: url(mixer.png);
+    background-size: cover;
+}
+.mainbox333{
+    height: 282px;
+    width: 494px;
+    background-image: url(price_drop.png);
+    background-size: cover;
+}
+.footer{
+    height: 360px;
+    width: 100%;
+    background-image: url(fotter.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
